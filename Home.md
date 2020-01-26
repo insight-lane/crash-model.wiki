@@ -1,1 +1,1 @@
-Welcome to the crash-model wiki!
+This wiki will contain more detailed information that may not be included in the README (for the sake of brevity). Refer to this if you'd like to do additional customization or contribute to the project.
